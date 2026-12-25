@@ -4,6 +4,7 @@ import type { InputDefinition, OutputDefinition, PropertyDefinition } from '@gra
 export class IntervalNode extends EventNode {
     readonly typeId = 'time-interval';
     readonly displayName = 'Interval';
+    readonly description = 'Emits the current ISO timestamp repeatedly at a configurable millisecond interval while enabled.';
     readonly category = { name: 'Time', accent: 'amber-400' as any };
     readonly visible = true;
 

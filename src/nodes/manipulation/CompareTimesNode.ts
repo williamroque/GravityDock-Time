@@ -5,6 +5,7 @@ import { intervalToDuration, isAfter, parseISO } from 'date-fns';
 export class CompareTimesNode extends BaseNode {
     readonly typeId = 'time-compare';
     readonly displayName = 'Compare Times';
+    readonly description = 'Computes the elapsed duration between two datetimes and checks whether Time A is after Time B.';
     readonly category = { name: 'Time', accent: 'indigo-500' as any };
     readonly visible = true;
 

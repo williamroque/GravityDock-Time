@@ -5,6 +5,7 @@ import { parse } from 'date-fns';
 export class ParseDateNode extends BaseNode {
     readonly typeId = 'time-parse';
     readonly displayName = 'Parse Date';
+    readonly description = 'Parses a date string using a date-fns format pattern and outputs an ISO timestamp.';
     readonly category = { name: 'Time', accent: 'emerald-400' as any };
     readonly visible = true;
 

@@ -5,6 +5,7 @@ import { addDays, differenceInMilliseconds, getDay, set } from 'date-fns';
 export class ScheduleNode extends EventNode {
     readonly typeId = 'time-schedule';
     readonly displayName = 'Schedule';
+    readonly description = 'Emits the current ISO timestamp on a recurring daily schedule for selected days of the week.';
     readonly category = { name: 'Time', accent: 'amber-400' as any };
     readonly visible = true;
 

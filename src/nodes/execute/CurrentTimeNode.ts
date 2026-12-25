@@ -4,6 +4,7 @@ import type { InputDefinition, OutputDefinition, PropertyDefinition } from '@gra
 export class CurrentTimeNode extends ExecuteNode {
     readonly typeId = 'time-current';
     readonly displayName = 'Current Time';
+    readonly description = 'Outputs the current date and time as an ISO 8601 timestamp string.';
     readonly category = { name: 'Time', accent: 'sky-500' as any };
     readonly visible = true;
 

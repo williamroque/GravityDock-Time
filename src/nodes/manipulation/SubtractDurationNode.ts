@@ -5,6 +5,7 @@ import { sub, parseISO } from 'date-fns';
 export class SubtractDurationNode extends BaseNode {
     readonly typeId = 'time-subtract-duration';
     readonly displayName = 'Subtract Duration';
+    readonly description = 'Subtracts a duration object from a datetime value and outputs the new ISO timestamp.';
     readonly category = { name: 'Time', accent: 'indigo-500' as any };
     readonly visible = true;
 

@@ -4,6 +4,7 @@ import type { InputDefinition, OutputDefinition, PropertyDefinition } from '@gra
 export class DurationNode extends BaseNode {
     readonly typeId = 'time-duration';
     readonly displayName = 'Duration';
+    readonly description = 'Constructs a duration object from configured years, months, weeks, days, hours, minutes, and seconds.';
     readonly category = { name: 'Time', accent: 'indigo-500' as any };
     readonly visible = true;
 

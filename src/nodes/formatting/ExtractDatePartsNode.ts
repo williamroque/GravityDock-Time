@@ -5,6 +5,7 @@ import { getYear, getMonth, getDate, getHours, getMinutes, getSeconds, parseISO 
 export class ExtractDatePartsNode extends BaseNode {
     readonly typeId = 'time-extract-parts';
     readonly displayName = 'Extract Parts';
+    readonly description = 'Extracts the year, month (1-12), day, hour, minute, and second from a datetime value.';
     readonly category = { name: 'Time', accent: 'emerald-400' as any };
     readonly visible = true;
 

@@ -5,6 +5,7 @@ import { add, parseISO } from 'date-fns';
 export class AddDurationNode extends BaseNode {
     readonly typeId = 'time-add-duration';
     readonly displayName = 'Add Duration';
+    readonly description = 'Adds a duration object to a datetime value and outputs the new ISO timestamp.';
     readonly category = { name: 'Time', accent: 'indigo-500' as any };
     readonly visible = true;
 

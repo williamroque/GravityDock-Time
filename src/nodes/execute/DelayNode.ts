@@ -5,6 +5,7 @@ import { add, differenceInMilliseconds } from 'date-fns';
 export class DelayNode extends ExecuteNode {
     readonly typeId = 'time-delay';
     readonly displayName = 'Delay';
+    readonly description = 'Waits for the specified duration before outputting the resulting ISO timestamp.';
     readonly category = { name: 'Time', accent: 'sky-500' as any };
     readonly visible = true;
 

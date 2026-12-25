@@ -16,5 +16,8 @@
       "label": "Duration",
       "color": "indigo-400"
     }
-  ]
+  ],
+  "author": "Gravity Dock",
+  "license": "MIT",
+  "minAppVersion": "1.1.0"
 }
